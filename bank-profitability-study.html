@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact of Inflation, ROA, and NPL on Bank Profitability (2021–2025)</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #0d0d0d;
+            color: #e5e5e5;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.75;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .back-link {
+            display: inline-block;
+            color: #999999;
+            text-decoration: none;
+            font-size: 14px;
+            margin-bottom: 30px;
+            transition: color 0.2s;
+        }
+        .back-link:hover {
+            color: #ffffff;
+        }
+        h1 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 34px;
+            font-weight: 700;
+            line-height: 1.25;
+            color: #ffffff;
+            margin-bottom: 18px;
+        }
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .badge {
+            border: 1px solid #333333;
+            background-color: #161616;
+            color: #cccccc;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 4px;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: #b0b0b0;
+            margin-bottom: 42px;
+        }
+        h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 25px;
+            font-weight: 700;
+            color: #ffffff;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #2c2c2c;
+            margin-top: 48px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 19px;
+            font-weight: 700;
+            color: #f0f0f0;
+            margin-top: 28px;
+            margin-bottom: 12px;
+        }
+        p {
+            margin-bottom: 16px;
+            color: #dcdcdc;
+            font-size: 16px;
+        }
+        ul {
+            margin-left: 22px;
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+            color: #dcdcdc;
+            font-size: 16px;
+        }
+        strong {
+            color: #ffffff;
+        }
+        .equation-box {
+            background-color: #161616;
+            border-left: 3px solid #555555;
+            padding: 14px 18px;
+            margin: 20px 0;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 15px;
+            color: #f5f5f5;
+            overflow-x: auto;
+        }
+        .figure-container {
+            margin: 26px 0;
+            background-color: #141414;
+            border: 1px solid #262626;
+            border-radius: 6px;
+            padding: 14px;
+            text-align: center;
+        }
+        .figure-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            display: block;
+            margin: 0 auto;
+        }
+        .figure-caption {
+            font-size: 13px;
+            color: #9a9a9a;
+            margin-top: 10px;
+        }
+        .footer-note {
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid #262626;
+            font-size: 14px;
+            color: #888888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <a href="index.html" class="back-link">&larr; Back to Portfolio</a>
+
+    <h1>Impact of Inflation, ROA, and NPL on Bank Profitability: A Panel Data Analysis of Commercial Banks in Bangladesh (2021–2025)</h1>
+
+    <div class="badges">
+        <span class="badge">STATA 17</span>
+        <span class="badge">SPSS</span>
+        <span class="badge">PANEL DATA</span>
+        <span class="badge">FIXED EFFECTS</span>
+    </div>
+
+    <p class="subtitle">
+        Examining how external macroeconomic inflation pressure and internal non-performing loan ratios shape return on assets across five Bangladeshi commercial banks.
+    </p>
+
+    <!-- 1. Project Overview -->
+    <h2>1. Project Overview</h2>
+    <p>
+        This project analyzes how external macroeconomic pressure and internal asset quality affect the profitability of commercial banks in Bangladesh. Focusing on a statistical panel of five banks across the years 2021 to 2025, the study uses quantitative methods to evaluate bank performance.
+    </p>
+    <p>
+        Return on Assets (ROA) functions as the principal indicator of profitability, while Non-Performing Loans (NPL), inflation, and portfolio size serve as the key explanatory variables. Stata 17 is used for econometric regression, and SPSS is used for descriptive profiling and visual charts. Ultimately, the results provide practical insights into credit risk governance and macroeconomic management.
+    </p>
+
+    <h3>Scope of the Study</h3>
+    <ul>
+        <li><strong>Banks:</strong> BRAC Bank PLC, City Bank PLC, Pubali Bank PLC, Dutch-Bangla Bank PLC, and Jamuna Bank PLC.</li>
+        <li><strong>Period:</strong> 2021 to 2025 (five years), giving 25 bank-year observations in a strongly balanced panel.</li>
+        <li><strong>Variables:</strong> Inflation, net profit, total assets, NPL ratio, ROA, and total loans.</li>
+        <li><strong>Tools:</strong> SPSS for descriptive statistics and charts; Stata 17 for correlation analysis and fixed-effects panel regression.</li>
+    </ul>
+
+    <!-- 2. Research Problem & Questions -->
+    <h2>2. Research Problem &amp; Research Questions</h2>
+    <p>
+        Bank profitability in Bangladesh faces pressure from two directions: a macroeconomic factor (inflation, which rose every year in the sample) and a bank-specific factor (non-performing loans, which erode earnings through provisioning). At the same time, banks of very different sizes report markedly different profit levels. Total net profit across the five banks grew from BDT 2,223 million in 2021 to BDT 5,489 million in 2025, yet individual institutions such as Dutch-Bangla Bank (2024) and Jamuna Bank (2022) experienced sharp drops. This study applies a fixed-effects panel model to identify which drivers consistently explain these differences once bank-specific characteristics are held constant.
+    </p>
+
+    <h3>Main Research Question</h3>
+    <ul>
+        <li>How do external macroeconomic conditions (inflation) and internal asset quality (non-performing loans) jointly influence the profitability (ROA) of commercial banks in Bangladesh?</li>
+    </ul>
+
+    <h3>Specific Research Questions</h3>
+    <ul>
+        <li>Does inflation have a statistically significant positive or negative effect on commercial bank profitability over the 2021–2025 period?</li>
+        <li>To what extent do non-performing loans (NPLs) erode bank profitability (ROA) across the sampled institutions?</li>
+        <li>Does bank size (total assets and loan portfolio) significantly moderate or contribute to profitability alongside macroeconomic and credit risk pressures?</li>
+    </ul>
+
+    <!-- 3. Literature Review & Variables -->
+    <h2>3. Key Variables</h2>
+    <ul>
+        <li><strong>Dependent Variable — Return on Assets (ROA):</strong> Calculated as net income divided by total assets, ROA shows how efficiently a bank converts its asset base into profit. Because it scales earnings relative to asset size, it allows fair comparison across both large and mid-sized banks.</li>
+        <li><strong>Independent Variables:</strong> Inflation, non-performing loans (NPL ratio), total assets, and total loans. Together, these indicators capture external price pressure, internal credit quality, and institutional scale.</li>
+    </ul>
+
+    <!-- 4. Research Methodology -->
+    <h2>4. Research Methodology</h2>
+    <p>
+        Secondary quantitative data were compiled directly from the published annual reports of the five sampled banks from 2021 through 2025, forming a balanced panel of 25 observations. Descriptive profiling (mean, standard deviation, median, minimum, maximum, skewness, and kurtosis) was conducted in SPSS, while pairwise correlations and fixed-effects panel regressions (<code>xtreg, fe</code> after declaring <code>xtset bank_id Year</code>) were estimated in Stata 17.
+    </p>
+
+    <div class="equation-box">
+        ROA<sub>it</sub> = &beta;<sub>0</sub> + &beta;<sub>1</sub>(Inflation<sub>t</sub>) + &beta;<sub>2</sub>(NPL<sub>it</sub>) + &beta;<sub>3</sub>(TotalAssets<sub>it</sub>) + &beta;<sub>4</sub>(TotalLoans<sub>it</sub>) + u<sub>i</sub> + e<sub>it</sub>
+    </div>
+
+    <p>
+        Here, <strong>ROA<sub>it</sub></strong> denotes Return on Assets for bank <em>i</em> in year <em>t</em>, <strong>&beta;<sub>0</sub></strong> is the baseline intercept, <strong>&beta;<sub>1</sub></strong> through <strong>&beta;<sub>4</sub></strong> represent the slope coefficients holding other factors constant, <strong>u<sub>i</sub></strong> captures unobserved bank-specific fixed effects, and <strong>e<sub>it</sub></strong> is the idiosyncratic error term.
+    </p>
+
+    <h3>Hypotheses Tested (Decision Rule: Reject H<sub>0</sub> if p &lt; 0.05)</h3>
+    <ul>
+        <li><strong>H1 (Inflation):</strong> Inflation has a significant effect on ROA.</li>
+        <li><strong>H2 (Credit Risk):</strong> Non-performing loans (NPL) have a significant negative effect on ROA.</li>
+        <li><strong>H3 (Asset Scale):</strong> Total assets have a significant effect on ROA.</li>
+        <li><strong>H4 (Loan Volume):</strong> Total loans have a significant effect on ROA.</li>
+        <li><strong>H5 (Fixed Effects):</strong> Bank-specific effects differ significantly from zero (<em>u<sub>i</sub> &ne; 0</em>), making fixed effects preferable to a pooled OLS model.</li>
+    </ul>
+
+    <!-- 5. Organizational Dataset Overview -->
+    <h2>5. Organizational Dataset Overview</h2>
+    <p>
+        In terms of asset scale (measured in BDT million), Pubali Bank, BRAC Bank, and City Bank represent the largest institutions in the sample. Dutch-Bangla Bank and Jamuna Bank operate on a smaller asset base and carried the highest NPL ratios in 2025 (6.43% and 4.49%, respectively).
+    </p>
+
+    <div class="figure-container">
+        <img src="YOUR_DATASET_OVERVIEW_IMAGE.png" alt="Key Figures from the Dataset (2021-2025)">
+        <div class="figure-caption">Figure 1: Key financial figures across the five sampled banks (2021–2025).</div>
+    </div>
+
+    <!-- 6. Analysis and Findings -->
+    <h2>6. Analysis &amp; Econometric Findings</h2>
+    <p>
+        Across the full panel, inflation and NPL emerge as the two statistically significant drivers of ROA. Each additional percentage point of inflation increases ROA by approximately 0.13 percentage points, while each additional percentage point of NPL reduces ROA by roughly 0.19 percentage points. Bank size and total loan volume show no statistically significant impact.
+    </p>
+
+    <h3>6.1 Descriptive Statistics (SPSS)</h3>
+    <p>
+        The sampled banks earned an average ROA of 1.11% with a low standard deviation (0.31%), indicating relatively consistent profitability across institutions. NPL averages 4.02% but peaks at 7.73% (Dutch-Bangla Bank in 2024), producing a right-skewed distribution. Net profit averages BDT 674.97 million and is similarly right-skewed due to high earnings by BRAC Bank and City Bank in 2024–2025.
+    </p>
+
+    <div class="figure-container">
+        <img src="YOUR_SPSS_DESCRIPTIVE_IMAGE.png" alt="SPSS Descriptive Statistics Output">
+        <div class="figure-caption">Figure 2: SPSS descriptive statistics across all 25 bank-year observations.</div>
+    </div>
+
+    <h3>6.2 Pairwise Correlation Analysis (STATA)</h3>
+    <p>
+        Net profit and ROA move strongly together (<em>r</em> = 0.7351). Inflation exhibits a moderate positive association with both net profit (0.6417) and ROA (0.4147), whereas NPL correlates negatively with profitability (net profit -0.4638, ROA -0.3257) and shows virtually no relationship with inflation (0.1247).
+    </p>
+
+    <div class="figure-container">
+        <img src="YOUR_STATA_CORRELATION_IMAGE.png" alt="STATA Correlation Matrix Output">
+        <div class="figure-caption">Figure 3: STATA pairwise correlation matrix (N = 25).</div>
+    </div>
+
+    <h3>6.3 Fixed-Effects Panel Regression (STATA)</h3>
+    <p>
+        The fixed-effects model explains 80.93% of the within-bank variation in ROA over time (within R-squared = 0.8093) and is jointly significant (<em>F</em>(4, 16) = 16.98, <em>p</em> = 0.0000). Both inflation (coefficient = 0.1324, <em>p</em> = 0.000) and NPL (coefficient = -0.1877, <em>p</em> = 0.000) are significant at the 1% level, supporting H1 and H2. Total assets (<em>p</em> = 0.941) and total loans (<em>p</em> = 0.314) are statistically insignificant, so H3 and H4 are not supported. Furthermore, the F-test for bank-specific effects (<em>F</em>(4, 16) = 15.07, <em>p</em> = 0.0000; &rho; = 0.9129) confirms strong heterogeneity across banks (H5).
+    </p>
+
+    <div class="figure-container">
+        <img src="YOUR_STATA_REGRESSION_IMAGE.png" alt="STATA Fixed-Effects Regression Output">
+        <div class="figure-caption">Figure 4: STATA fixed-effects panel regression results (Dependent Variable: ROA).</div>
+    </div>
+
+    <h3>6.4 Bank-by-Bank Visual Comparison (SPSS)</h3>
+    <p>
+        Comparing mean ROA and NPL across the 2021–2025 period highlights that City Bank achieved the highest average ROA and BRAC Bank generated the highest net profit, whereas Dutch-Bangla Bank and Jamuna Bank faced substantially higher non-performing loan burdens.
+    </p>
+
+    <div class="figure-container">
+        <img src="YOUR_SPSS_BARCHART_IMAGE.png" alt="Comparison of Mean ROA and NPL Across Selected Banks">
+        <div class="figure-caption">Figure 5: Mean ROA and NPL comparison across selected commercial banks (2021–2025).</div>
+    </div>
+
+    <!-- 7. Conclusion -->
+    <h2>7. Conclusion</h2>
+    <p>
+        Evaluating commercial banks in Bangladesh from 2021 to 2025 demonstrates that asset quality and macroeconomic pricing dynamics outweigh sheer institutional size in driving profitability. In the fixed-effects regression, inflation raised ROA by 0.13 percentage points per unit increase—consistent with banks repricing loans faster than deposits during anticipated inflation—while rising NPLs reduced ROA by 0.19 percentage points per unit increase (Pearson <em>r</em> = -0.3257). Because total assets and total loan volume had no statistically significant effect on ROA, expanding loan portfolios without strict credit risk control does not translate into higher efficiency.
+    </p>
+
+    <div class="footer-note">
+        Data Source: Published Annual Reports (2021–2025) of BRAC Bank PLC, City Bank PLC, Pubali Bank PLC, Dutch-Bangla Bank PLC, and Jamuna Bank PLC.
+    </div>
+</div>
+
+</body>
+</html>
